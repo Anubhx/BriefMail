@@ -15,6 +15,10 @@
   [Live Demo](https://briefmail.vercel.app) · [Architecture](#-system-architecture) · [Workflows](#-automated-workflow-pipelines) · [Quick Start](#-quick-start)
 </div>
 
+<p align="center">
+  <img src="docs/demo.gif" alt="BriefMail Interactive Demo" width="100%" />
+</p>
+
 ---
 
 ## 📌 Overview
