@@ -107,7 +107,7 @@ export const OtpEmailBlockCard: React.FC<{
       animate={{ opacity: 1, scale: 1, y: 0 }}
       exit={{ opacity: 0, scale: 0.9, transition: { duration: 0.15 } }}
       transition={{ type: "spring", stiffness: 350, damping: 25 }}
-      className={`group relative rounded-2xl p-5 border flex flex-col justify-between transition-all duration-200 ${
+      className={`group relative rounded-lg p-5 border flex flex-col justify-between transition-all duration-200 ${
         isExpired
           ? "bg-surface-subtle/60 border-border-default opacity-75"
           : "bg-surface-elevated border-amber-300/70 shadow-xs hover:shadow-sm hover:border-amber-400"
@@ -117,7 +117,7 @@ export const OtpEmailBlockCard: React.FC<{
       <div className="flex items-center justify-between gap-2 mb-3">
         <div className="flex items-center gap-2">
           <span
-            className={`inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full text-[11px] font-medium tracking-wide ${
+            className={`inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full text-[11px] font-medium ${
               isExpired
                 ? "bg-surface-subtle text-text-muted border border-border-default"
                 : "bg-amber-50 text-amber-800 border border-amber-200/80"
@@ -129,11 +129,11 @@ export const OtpEmailBlockCard: React.FC<{
 
           {/* Auto-expire visual */}
           {isExpired ? (
-            <span className="inline-flex items-center gap-1 px-2 py-0.5 rounded-full text-[10px] font-medium bg-rose-50 text-rose-700 border border-rose-200/70">
+            <span className="inline-flex items-center gap-1 px-2 py-0.5 rounded-full text-[11px] font-medium bg-rose-50 text-rose-700 border border-rose-200/70">
               Expired
             </span>
           ) : (
-            <span className="inline-flex items-center gap-1 px-2 py-0.5 rounded-full text-[10px] font-medium bg-emerald-50 text-emerald-800 border border-emerald-200/70">
+            <span className="inline-flex items-center gap-1 px-2 py-0.5 rounded-full text-[11px] font-medium bg-emerald-50 text-emerald-800 border border-emerald-200/70">
               <span className="w-1.5 h-1.5 rounded-full bg-emerald-600 animate-pulse" />
               Active
             </span>
@@ -168,7 +168,7 @@ export const OtpEmailBlockCard: React.FC<{
         }`}
       >
         <span
-          className={`font-mono text-2xl sm:text-3xl font-bold tracking-widest select-all ${
+          className={`font-mono text-2xl sm:text-3xl font-bold select-all ${
             isExpired
               ? "text-text-muted line-through"
               : "text-text-primary"
@@ -284,12 +284,12 @@ export const ActionBlockGrid: React.FC<ActionBlockGridProps> = ({
           {[1, 2, 3].map((i) => (
             <div
               key={i}
-              className="h-44 rounded-2xl bg-surface-elevated border border-border-default animate-pulse p-5"
+              className="h-44 rounded-lg bg-surface-elevated border border-border-default animate-pulse p-5"
             />
           ))}
         </div>
       ) : totalItems === 0 ? (
-        <div className="rounded-2xl border border-border-default bg-surface-elevated p-8 text-center flex flex-col items-center justify-center">
+        <div className="rounded-lg border border-border-default bg-surface-elevated p-8 text-center flex flex-col items-center justify-center">
           <div className="h-10 w-10 rounded-xl bg-emerald-50 text-emerald-700 flex items-center justify-center mb-2 border border-emerald-200">
             <Check className="h-5 w-5" />
           </div>
@@ -358,36 +358,36 @@ const ActionBlockCard: React.FC<{ item: ActionItem; onDismiss: () => void }> = (
       animate={{ opacity: 1, scale: 1, y: 0 }}
       exit={{ opacity: 0, scale: 0.85, transition: { duration: 0.2 } }}
       transition={{ type: "spring", stiffness: 350, damping: 25 }}
-      className="group relative rounded-2xl bg-surface-elevated p-5 border border-border-default shadow-xs hover:border-border-hover flex flex-col justify-between transition-all duration-200"
+      className="group relative rounded-lg bg-surface-elevated p-5 border border-border-default shadow-xs hover:border-border-hover flex flex-col justify-between transition-all duration-200"
     >
       {/* Top Header: Badge + Dismiss Button */}
       <div className="flex items-center justify-between gap-2 mb-3">
         {blockKind === "otp" && (
-          <span className="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full text-[11px] font-medium bg-amber-50 text-amber-800 border border-amber-200/80 tracking-wide">
+          <span className="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full text-[11px] font-medium bg-amber-50 text-amber-800 border border-amber-200/80 ">
             <KeyRound className="h-3 w-3" />
             OTP Verification
           </span>
         )}
         {blockKind === "payment" && (
-          <span className="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full text-[11px] font-medium bg-rose-50 text-rose-800 border border-rose-200/80 tracking-wide">
+          <span className="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full text-[11px] font-medium bg-rose-50 text-rose-800 border border-rose-200/80 ">
             <CreditCard className="h-3 w-3" />
             Payment Due
           </span>
         )}
         {blockKind === "rsvp" && (
-          <span className="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full text-[11px] font-medium bg-purple-50 text-purple-800 border border-purple-200/80 tracking-wide">
+          <span className="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full text-[11px] font-medium bg-purple-50 text-purple-800 border border-purple-200/80 ">
             <CalendarCheck className="h-3 w-3" />
             Meeting RSVP
           </span>
         )}
         {blockKind === "document" && (
-          <span className="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full text-[11px] font-medium bg-sky-50 text-sky-800 border border-sky-200/80 tracking-wide">
+          <span className="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full text-[11px] font-medium bg-sky-50 text-sky-800 border border-sky-200/80 ">
             <FileUp className="h-3 w-3" />
             Document Submit
           </span>
         )}
         {blockKind === "generic" && (
-          <span className="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full text-[11px] font-medium bg-surface-subtle text-text-secondary border border-border-default tracking-wide">
+          <span className="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full text-[11px] font-medium bg-surface-subtle text-text-secondary border border-border-default ">
             <AlertCircle className="h-3 w-3" />
             Action Required
           </span>
@@ -477,7 +477,7 @@ const OtpBlockContent: React.FC<{
 
       {/* Large Mono Code Box */}
       <div className="rounded-xl bg-surface-subtle border border-border-default p-3 flex items-center justify-between gap-3">
-        <span className="font-mono text-2xl sm:text-3xl font-bold tracking-widest text-text-primary select-all">
+        <span className="font-mono text-2xl sm:text-3xl font-bold text-text-primary select-all">
           {rawCode}
         </span>
         <button
@@ -545,7 +545,7 @@ const PaymentBlockContent: React.FC<{
 
       <div className="rounded-xl bg-surface-subtle border border-border-default p-3 flex items-baseline justify-between">
         <div>
-          <span className="text-[10px] uppercase font-mono text-text-muted block">
+          <span className="text-[11px] font-mono text-text-muted block">
             Amount Due
           </span>
           <span className="font-mono text-2xl font-bold text-text-primary">
@@ -555,7 +555,7 @@ const PaymentBlockContent: React.FC<{
 
         {dueDate && (
           <div className="text-right">
-            <span className="text-[10px] uppercase font-mono text-text-muted block">
+            <span className="text-[11px] font-mono text-text-muted block">
               Due Date
             </span>
             <span className="text-xs font-mono font-medium text-text-secondary">
@@ -622,7 +622,7 @@ const RsvpBlockContent: React.FC<{
 
       {responded ? (
         <div className="p-2.5 rounded-xl bg-emerald-50 border border-emerald-200 text-emerald-800 text-xs font-medium text-center">
-          ✓ RSVP {responded === "accepted" ? "Accepted" : "Declined"}!
+          RSVP {responded === "accepted" ? "Accepted" : "Declined"}!
         </div>
       ) : (
         <div className="flex items-center gap-2 pt-1">

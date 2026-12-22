@@ -9,7 +9,7 @@ const PRINCIPLES = [
   },
   {
     title: "Privacy by default",
-    body: "Structured metadata and summaries live in Postgres with row-level security - not permanent copies of your full email bodies.",
+    body: "Your mail and its summaries are stored in Postgres with row-level security, so each account can only read its own rows.",
   },
   {
     title: "Speed as a feature",
@@ -21,7 +21,7 @@ export function PhilosophySection() {
   return (
     <section id="philosophy" className="py-20 md:py-[120px]">
       <div className="max-w-[1200px] mx-auto px-6 md:px-10">
-        <div className="bg-[var(--surface)] border border-[var(--border)] rounded-[16px] p-6 sm:p-9 md:p-16">
+        <div className="bg-[var(--surface)] border border-[var(--border)] rounded-lg p-6 sm:p-9 md:p-16">
           {/* Top text block */}
           <div className="grid grid-cols-1 md:grid-cols-[0.45fr_0.55fr] gap-6 md:gap-12 mb-10 md:mb-14">
             <h2

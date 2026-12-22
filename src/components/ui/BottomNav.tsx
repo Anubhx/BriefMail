@@ -92,7 +92,7 @@ function BottomNavContent() {
       {/* Slide-up "More" Sheet */}
       <AnimatePresence>
         {isMoreOpen && (
-          <div className="lg:hidden fixed inset-0 z-50 flex flex-col justify-end bg-black/30 backdrop-blur-xs">
+          <div className="lg:hidden fixed inset-0 z-50 flex flex-col justify-end bg-black/30">
             <motion.div
               initial={{ opacity: 0 }}
               animate={{ opacity: 1 }}
@@ -208,7 +208,7 @@ function BottomNavContent() {
                 )}
 
                 <Icon className="w-5 h-5" />
-                <span className="text-[10px] font-ui tracking-tight leading-none">
+                <span className="text-[11px] font-ui tracking-tight leading-none">
                   {item.label}
                 </span>
               </Link>
@@ -236,7 +236,7 @@ function BottomNavContent() {
               />
             )}
             <MoreHorizontal className="w-5 h-5" />
-            <span className="text-[10px] font-ui tracking-tight leading-none">
+            <span className="text-[11px] font-ui tracking-tight leading-none">
               More
             </span>
           </button>

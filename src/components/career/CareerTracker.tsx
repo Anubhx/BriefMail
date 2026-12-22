@@ -6,7 +6,7 @@ import { ActionCard } from "@/components/ui/ActionCard";
 export const CareerTracker: React.FC = () => {
   return (
     <div className="flex flex-col gap-3">
-      <h3 className="font-ui text-xs font-semibold uppercase tracking-wider text-text-muted">
+      <h3 className="font-ui text-xs font-semibold text-text-muted">
         Career Opportunities & Applications
       </h3>
       <ActionCard

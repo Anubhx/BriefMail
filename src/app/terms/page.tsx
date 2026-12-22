@@ -30,7 +30,7 @@ export default function TermsPage() {
       {/* Content */}
       <main className="max-w-4xl mx-auto w-full py-12 flex-1 space-y-8 leading-relaxed">
         <div className="space-y-2">
-          <span className="text-xs font-mono uppercase tracking-widest text-brand">Legal & Terms</span>
+          <span className="text-xs font-mono text-brand">Legal & Terms</span>
           <h1 className="font-serif text-3xl sm:text-4xl font-bold tracking-tight text-text-primary">
             Terms of Service
           </h1>

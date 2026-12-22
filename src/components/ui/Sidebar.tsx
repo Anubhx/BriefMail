@@ -66,7 +66,7 @@ function SidebarContent() {
 
         {/* Section 1: Main Navigation */}
         <div className="flex flex-col gap-0.5">
-          <span className="px-2 text-[10px] font-mono font-medium uppercase tracking-wider text-text-muted mb-1">
+          <span className="px-2 text-[11px] font-mono font-medium text-text-muted mb-1">
             Mail
           </span>
           {mainNavItems.map((item) => {
@@ -103,7 +103,7 @@ function SidebarContent() {
                 {item.badge && item.badge > 0 ? (
                   <span
                     className={clsx(
-                      "px-1.5 py-0.2 rounded font-mono text-[10px] leading-none",
+                      "px-1.5 py-0.2 rounded font-mono text-[11px] leading-none",
                       isActive
                         ? "bg-brand/10 text-brand font-semibold"
                         : "bg-surface-subtle text-text-muted"
@@ -119,7 +119,7 @@ function SidebarContent() {
 
         {/* Section 2: Categories */}
         <div className="flex flex-col gap-0.5">
-          <span className="px-2 text-[10px] font-mono font-medium uppercase tracking-wider text-text-muted mb-1">
+          <span className="px-2 text-[11px] font-mono font-medium text-text-muted mb-1">
             Categories
           </span>
           {categoryNavItems.map((item) => {
@@ -159,7 +159,7 @@ function SidebarContent() {
         {/* Section 3: Accounts */}
         <div className="flex flex-col gap-0.5">
           <div className="flex items-center justify-between px-2 mb-1">
-            <span className="text-[10px] font-mono font-medium uppercase tracking-wider text-text-muted">
+            <span className="text-[11px] font-mono font-medium text-text-muted">
               Accounts
             </span>
             <Link

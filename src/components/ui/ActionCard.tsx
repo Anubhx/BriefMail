@@ -44,7 +44,7 @@ export const ActionCard: React.FC<ActionCardProps> = ({
       <div className="flex items-center justify-between gap-2 mb-1.5">
         <div className="flex items-center gap-2">
           {badge && (
-            <span className="font-ui text-[11px] font-medium tracking-wide uppercase px-2 py-0.5 rounded-full bg-brand-subtle text-brand-hover border border-brand/20">
+            <span className="font-ui text-[11px] font-medium px-2 py-0.5 rounded-full bg-brand-subtle text-brand-hover border border-brand/20">
               {badge}
             </span>
           )}

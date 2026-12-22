@@ -6,22 +6,22 @@ const config: Config = {
     extend: {
       colors: {
         brand: {
-          DEFAULT: "#FF5A2A",
-          hover: "#E94D21",
-          pressed: "#CF421C",
-          subtle: "rgba(255, 90, 42, 0.08)",
-          muted: "rgba(255, 90, 42, 0.15)",
+          DEFAULT: "#C2410C",
+          hover: "#9A3412",
+          pressed: "#7C2D12",
+          subtle: "rgba(194, 65, 12, 0.08)",
+          muted: "rgba(194, 65, 12, 0.15)",
         },
         background: {
           DEFAULT: "#FFFFFF",
         },
         surface: {
-          canvas: "#F5F3EE",
-          base: "#F5F3EE",
+          canvas: "#F6F6F4",
+          base: "#F6F6F4",
           DEFAULT: "#FFFFFF",
           primary: "#FFFFFF",
-          secondary: "#F8F7F4",
-          elevated: "#F8F7F4",
+          secondary: "#FAFAF9",
+          elevated: "#FAFAF9",
           subtle: "#F1F0EC",
           overlay: "#FFFFFF",
         },
@@ -33,8 +33,8 @@ const config: Config = {
         text: {
           primary: "#171717",
           secondary: "#4A4A45",
-          muted: "#77766F",
-          disabled: "#A2A098",
+          muted: "#63625B",
+          disabled: "#7A7971",
         },
         cat: {
           finance: "#2FA66A",

@@ -231,7 +231,7 @@ function InboxContent() {
         {/* Email List Column */}
         <div className="flex-1 lg:w-[420px] lg:flex-initial flex flex-col bg-surface rounded-lg border border-border overflow-hidden min-w-0">
           <div className="flex items-center justify-between px-4 py-2.5 border-b border-border bg-surface-secondary">
-            <h2 className="text-xs font-ui font-semibold text-text-primary uppercase tracking-wider">
+            <h2 className="text-xs font-ui font-semibold text-text-primary ">
               {activeCategory === "all" ? "All Messages" : activeCategory.replace("_", " ")}
             </h2>
             <span className="text-[11px] font-mono text-text-muted">

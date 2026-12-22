@@ -133,7 +133,7 @@ export const OfferDetailsPanel: React.FC<OfferPanelProps> = ({
       if (days > 0) {
         return { text: `Joining in ${days} days`, urgent: days <= 7, type: "future" };
       } else if (days === 0) {
-        return { text: "Joining Today! 🎉", urgent: true, type: "today" };
+        return { text: "Joining Today!", urgent: true, type: "today" };
       } else {
         return { text: `Joined ${Math.abs(days)} days ago`, urgent: false, type: "past" };
       }
@@ -229,7 +229,7 @@ export const OfferDetailsPanel: React.FC<OfferPanelProps> = ({
                         ? st === "accepted"
                           ? "bg-[#2FA66A] text-white font-semibold"
                           : st === "declined"
-                            ? "bg-[#CF421C] text-white font-semibold"
+                            ? "bg-[#7C2D12] text-white font-semibold"
                             : "bg-[#D58A00] text-white font-semibold"
                         : "bg-surface text-text-muted hover:text-text-primary border border-border-default"
                       }`}
@@ -252,7 +252,7 @@ export const OfferDetailsPanel: React.FC<OfferPanelProps> = ({
 
           {/* CTC Breakdown Section */}
           <div className="space-y-3">
-            <h3 className="text-[11px] font-mono font-semibold uppercase tracking-wider text-text-muted flex items-center gap-1.5">
+            <h3 className="text-[11px] font-mono font-semibold text-text-muted flex items-center gap-1.5">
               <DollarSign className="h-3.5 w-3.5 text-text-muted" />
               Compensation (LPA - Lakhs / Annum)
             </h3>
@@ -304,7 +304,7 @@ export const OfferDetailsPanel: React.FC<OfferPanelProps> = ({
 
           {/* Dates & Schedule */}
           <div className="space-y-3">
-            <h3 className="text-[11px] font-mono font-semibold uppercase tracking-wider text-text-muted flex items-center gap-1.5">
+            <h3 className="text-[11px] font-mono font-semibold text-text-muted flex items-center gap-1.5">
               <Calendar className="h-3.5 w-3.5 text-text-muted" />
               Important Dates
             </h3>
@@ -338,7 +338,7 @@ export const OfferDetailsPanel: React.FC<OfferPanelProps> = ({
 
           {/* Location & Work Mode */}
           <div className="space-y-3">
-            <h3 className="text-[11px] font-mono font-semibold uppercase tracking-wider text-text-muted flex items-center gap-1.5">
+            <h3 className="text-[11px] font-mono font-semibold text-text-muted flex items-center gap-1.5">
               <MapPin className="h-3.5 w-3.5 text-text-muted" />
               Location & Work Setup
             </h3>
@@ -376,7 +376,7 @@ export const OfferDetailsPanel: React.FC<OfferPanelProps> = ({
 
           {/* Offer Letter Document URL / Storage */}
           <div className="space-y-2.5">
-            <h3 className="text-[11px] font-mono font-semibold uppercase tracking-wider text-text-muted flex items-center gap-1.5">
+            <h3 className="text-[11px] font-mono font-semibold text-text-muted flex items-center gap-1.5">
               <FileText className="h-3.5 w-3.5 text-text-muted" />
               Offer Letter Document
             </h3>

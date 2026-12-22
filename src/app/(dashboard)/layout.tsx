@@ -69,7 +69,7 @@ export default function DashboardLayout({
               <li>
                 <Link
                   href="/inbox"
-                  className="hidden sm:inline uppercase tracking-widest text-text-muted hover:text-text-primary transition-colors"
+                  className="hidden sm:inline text-text-muted hover:text-text-primary transition-colors"
                 >
                   BriefMail
                 </Link>

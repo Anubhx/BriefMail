@@ -121,7 +121,7 @@ export const KanbanCard: React.FC<KanbanCardProps> = ({
           >
             <GripVertical className="h-3.5 w-3.5" />
           </button>
-          <span className="inline-flex items-center gap-1 text-[10px] uppercase font-mono px-1.5 py-0.2 rounded bg-surface-secondary text-text-muted border border-border-default">
+          <span className="inline-flex items-center gap-1 text-[11px] font-mono px-1.5 py-0.2 rounded bg-surface-secondary text-text-muted border border-border-default">
             {source}
           </span>
         </div>
@@ -136,7 +136,7 @@ export const KanbanCard: React.FC<KanbanCardProps> = ({
             type="button"
             onPointerDown={(e) => e.stopPropagation()}
             onClick={handleDelete}
-            className="opacity-70 hover:opacity-100 transition-opacity p-0.5 text-text-muted hover:text-[#CF421C] rounded hover:bg-surface-secondary cursor-pointer relative z-10"
+            className="opacity-70 hover:opacity-100 transition-opacity p-0.5 text-text-muted hover:text-[#7C2D12] rounded hover:bg-surface-secondary cursor-pointer relative z-10"
             title="Remove this from Career?"
             aria-label="Remove this from Career?"
           >
@@ -169,7 +169,7 @@ export const KanbanCard: React.FC<KanbanCardProps> = ({
                 : "Offer Received!"}
             </span>
           </div>
-          <span className="text-[10px] text-[#2FA66A] underline font-medium shrink-0">
+          <span className="text-[11px] text-[#2FA66A] underline font-medium shrink-0">
             Details
           </span>
         </div>

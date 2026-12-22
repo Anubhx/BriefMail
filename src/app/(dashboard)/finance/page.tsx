@@ -159,7 +159,7 @@ export default function FinancePage() {
               
               <div className="grid grid-cols-1 lg:grid-cols-2 gap-6">
                 <div>
-                  <h3 className="text-xs font-mono font-semibold uppercase tracking-wider text-text-muted mb-3">
+                  <h3 className="text-xs font-mono font-semibold text-text-muted mb-3">
                     Upcoming Liabilities & EMIs
                   </h3>
                   <EMITimeline
@@ -169,7 +169,7 @@ export default function FinancePage() {
                 </div>
 
                 <div>
-                  <h3 className="text-xs font-mono font-semibold uppercase tracking-wider text-text-muted mb-3">
+                  <h3 className="text-xs font-mono font-semibold text-text-muted mb-3">
                     Recent Transactions
                   </h3>
                   <TransactionList transactions={(transactions ?? []).slice(0, 4)} />

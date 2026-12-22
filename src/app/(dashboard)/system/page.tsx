@@ -112,11 +112,11 @@ export default function SystemTriagePage() {
             {[1, 2, 3].map((i) => (
               <div
                 key={i}
-                className="h-44 rounded-2xl bg-surface-elevated border border-border-default animate-pulse p-5"
+                className="h-44 rounded-lg bg-surface-elevated border border-border-default animate-pulse p-5"
               />
             ))}
           </div>
-          <div className="h-20 rounded-2xl bg-surface-elevated border border-border-default animate-pulse" />
+          <div className="h-20 rounded-lg bg-surface-elevated border border-border-default animate-pulse" />
         </div>
       ) : (
         <>

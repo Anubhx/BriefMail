@@ -144,7 +144,7 @@ export const MeetingCard: React.FC<MeetingCardProps> = ({ meeting, isPast = fals
 
   return (
     <div
-      className={`group relative rounded-2xl bg-surface-elevated p-5 sm:p-6 border transition-all duration-200 shadow-xs hover:border-border-hover ${
+      className={`group relative rounded-lg bg-surface-elevated p-5 sm:p-6 border transition-all duration-200 shadow-xs hover:border-border-hover ${
         isHappeningNow
           ? "border-emerald-300 ring-1 ring-emerald-300/50 bg-emerald-50/[0.04]"
           : isSoon
@@ -221,7 +221,7 @@ export const MeetingCard: React.FC<MeetingCardProps> = ({ meeting, isPast = fals
           {/* Organizer */}
           {meeting.organizer_name || meeting.organizer_email ? (
             <div className="text-xs">
-              <span className="text-text-muted block text-[10px] uppercase font-mono">
+              <span className="text-text-muted block text-[11px] font-mono">
                 Host
               </span>
               <span className="text-text-primary font-medium">
@@ -238,7 +238,7 @@ export const MeetingCard: React.FC<MeetingCardProps> = ({ meeting, isPast = fals
                   <div
                     key={idx}
                     title={att.name || att.email}
-                    className="flex h-7 w-7 items-center justify-center rounded-full bg-surface-subtle text-[10px] font-bold text-text-primary ring-2 ring-surface-elevated border border-border-default uppercase"
+                    className="flex h-7 w-7 items-center justify-center rounded-full bg-surface-subtle text-[11px] font-bold text-text-primary ring-2 ring-surface-elevated border border-border-default "
                   >
                     {(att.name || att.email).charAt(0)}
                   </div>
