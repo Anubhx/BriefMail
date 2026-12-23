@@ -58,12 +58,12 @@ export const KanbanColumn: React.FC<KanbanColumnProps> = ({
       <div className="p-3 border-b border-border-default flex items-center justify-between bg-surface/40">
         <div className="flex items-center gap-2">
           <div className={`h-2 w-2 rounded-full ${config.color}`} />
-          <h3 className="font-ui font-semibold text-xs uppercase tracking-wider text-text-primary">
+          <h3 className="font-ui font-semibold text-xs text-text-primary">
             {config.title}
           </h3>
         </div>
         <span
-          className="px-2 py-0.5 rounded text-[10px] font-mono font-semibold bg-surface text-text-secondary border border-border-default"
+          className="px-2 py-0.5 rounded text-[11px] font-mono font-semibold bg-surface text-text-secondary border border-border-default"
         >
           {applications.length}
         </span>
@@ -75,10 +75,10 @@ export const KanbanColumn: React.FC<KanbanColumnProps> = ({
           <button
             type="button"
             onClick={onClearJobAlerts}
-            className="w-full flex items-center justify-center gap-1.5 py-1.5 px-2.5 text-[11px] font-medium text-text-muted hover:text-[#CF421C] bg-surface hover:bg-surface-secondary border border-border-default hover:border-[#CF421C]/30 rounded-md transition-all shadow-2xs group cursor-pointer"
+            className="w-full flex items-center justify-center gap-1.5 py-1.5 px-2.5 text-[11px] font-medium text-text-muted hover:text-[#7C2D12] bg-surface hover:bg-surface-secondary border border-border-default hover:border-[#7C2D12]/30 rounded-md transition-all shadow-2xs group cursor-pointer"
             title="Clear all job alert emails from Applied"
           >
-            <Trash2 className="w-3.5 h-3.5 text-text-muted group-hover:text-[#CF421C] transition-colors" />
+            <Trash2 className="w-3.5 h-3.5 text-text-muted group-hover:text-[#7C2D12] transition-colors" />
             <span>
               Clear all job alerts
               {typeof jobAlertsCount === "number" && jobAlertsCount > 0

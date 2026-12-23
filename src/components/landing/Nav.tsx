@@ -9,7 +9,7 @@ export function Nav() {
   return (
     <nav
       id="nav"
-      className="fixed top-0 left-0 right-0 z-[100] py-5 md:py-[26px] bg-[rgba(245,243,238,0)] border-b border-transparent transition-[background,border-color,backdrop-filter] duration-300 [&.scrolled]:bg-[rgba(245,243,238,0.85)] [&.scrolled]:backdrop-blur-[10px] [&.scrolled]:border-[var(--border)]"
+      className="fixed top-0 left-0 right-0 z-[100] py-5 md:py-[26px] bg-[rgba(246,246,244,0)] border-b border-transparent transition-[background,border-color,backdrop-filter] duration-300 [&.scrolled]:bg-[rgba(246,246,244,0.85)] [&.scrolled]: [&.scrolled]:border-[var(--border)]"
     >
       <div className="max-w-[1200px] mx-auto px-6 md:px-10 flex items-center justify-between">
         {/* Logo */}
@@ -23,7 +23,7 @@ export function Nav() {
         </Link>
 
         {/* Center Nav Links (Desktop) */}
-        <div className="hidden md:flex items-center gap-9 text-[14px] text-[var(--text-2)]">
+        <div className="hidden lg:flex items-center gap-9 text-[14px] text-[var(--text-2)]">
           <a
             href="#problem"
             data-hover
@@ -75,7 +75,7 @@ export function Nav() {
 
             <SignUpButton mode="modal">
               <SplitButton>
-                Connect Gmail →
+                Connect Gmail
               </SplitButton>
             </SignUpButton>
           </Show>
@@ -89,7 +89,7 @@ export function Nav() {
                 whileTap={{ y: 0 }}
                 data-hover
               >
-                Open Workspace →
+                Open Workspace
               </motion.button>
             </Link>
             <UserButton />

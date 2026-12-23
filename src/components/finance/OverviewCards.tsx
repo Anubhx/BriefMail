@@ -80,8 +80,8 @@ export function OverviewCards({ data, isLoading }: OverviewCardsProps) {
       value: formatCurrency(totalDebits ?? 0),
       subtitle: (totalDebits ?? 0) > 0 ? "Bank & UPI transactions" : "No debits this month",
       icon: TrendingDown,
-      color: "text-[#CF421C]",
-      bgColor: "bg-[#CF421C]/10 border-[#CF421C]/20",
+      color: "text-[#7C2D12]",
+      bgColor: "bg-[#7C2D12]/10 border-[#7C2D12]/20",
     },
     {
       id: "credits",
@@ -145,7 +145,7 @@ export function OverviewCards({ data, isLoading }: OverviewCardsProps) {
               </div>
 
               {card.badge && (
-                <span className="px-2 py-0.5 rounded text-[10px] font-mono font-semibold bg-[#F8F7F4] text-[#D58A00] border border-[#D58A00]/20">
+                <span className="px-2 py-0.5 rounded text-[11px] font-mono font-semibold bg-[#FAFAF9] text-[#D58A00] border border-[#D58A00]/20">
                   {card.badge}
                 </span>
               )}

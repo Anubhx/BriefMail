@@ -173,7 +173,7 @@ export function TransactionList({ transactions }: TransactionListProps) {
             return (
               <div key={dateStr} className="flex flex-col gap-1.5">
                 <div className="flex items-center justify-between px-1">
-                  <span className="text-[11px] font-mono font-semibold text-text-muted uppercase tracking-wider">
+                  <span className="text-[11px] font-mono font-semibold text-text-muted ">
                     {dateDisplay}
                   </span>
                   <span className="text-[11px] font-mono text-text-muted">
@@ -218,7 +218,7 @@ export function TransactionList({ transactions }: TransactionListProps) {
                                 {tx.payment_mode ?? "UPI"}
                               </span>
                               <span>•</span>
-                              <span className="px-1.5 py-0.2 rounded bg-surface-secondary text-[10px] font-mono text-text-secondary border border-border-default">
+                              <span className="px-1.5 py-0.2 rounded bg-surface-secondary text-[11px] font-mono text-text-secondary border border-border-default">
                                 {tx.category ?? "General"}
                               </span>
                             </div>
@@ -234,7 +234,7 @@ export function TransactionList({ transactions }: TransactionListProps) {
                           >
                             {isCredit ? `+${formatCurrency(txAmount ?? 0)}` : `-${formatCurrency(txAmount ?? 0)}`}
                           </span>
-                          <span className="text-[10px] text-text-muted uppercase font-mono">
+                          <span className="text-[11px] text-text-muted font-mono">
                             {tx.type ?? "debit"}
                           </span>
                         </div>

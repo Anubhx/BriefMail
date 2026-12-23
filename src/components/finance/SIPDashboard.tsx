@@ -79,7 +79,7 @@ export function SIPDashboard({
         <div className="lg:col-span-2 p-4 sm:p-5 rounded-lg bg-surface border border-border-default shadow-xs flex flex-col justify-between">
           <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 border-b border-border-default pb-4 mb-4">
             <div>
-              <span className="text-[11px] font-mono font-semibold uppercase tracking-wider text-text-muted">
+              <span className="text-[11px] font-mono font-semibold text-text-muted">
                 Total Portfolio Value
               </span>
               <h2 className="text-2xl sm:text-3xl font-bold font-mono text-text-primary tracking-tight mt-0.5">
@@ -93,7 +93,7 @@ export function SIPDashboard({
                   "px-2.5 py-1 rounded text-xs font-mono font-bold flex items-center gap-1 border",
                   (overallReturn ?? 0) >= 0
                     ? "bg-[#2FA66A]/10 text-[#2FA66A] border-[#2FA66A]/20"
-                    : "bg-[#CF421C]/10 text-[#CF421C] border-[#CF421C]/20"
+                    : "bg-[#7C2D12]/10 text-[#7C2D12] border-[#7C2D12]/20"
                 )}
               >
                 {(overallReturn ?? 0) >= 0 ? <ArrowUpRight className="w-3.5 h-3.5" /> : <ArrowDownRight className="w-3.5 h-3.5" />}
@@ -114,7 +114,7 @@ export function SIPDashboard({
               <span
                 className={clsx(
                   "text-base font-bold font-mono",
-                  (portfolioTotal ?? 0) >= (investedTotal ?? 0) ? "text-[#2FA66A]" : "text-[#CF421C]"
+                  (portfolioTotal ?? 0) >= (investedTotal ?? 0) ? "text-[#2FA66A]" : "text-[#7C2D12]"
                 )}
               >
                 {(portfolioTotal ?? 0) >= (investedTotal ?? 0) ? "+" : ""}
@@ -126,7 +126,7 @@ export function SIPDashboard({
 
         {/* Portfolio Distribution SVG Donut Chart */}
         <div className="p-4 sm:p-5 rounded-lg bg-surface border border-border-default shadow-xs flex flex-col items-center justify-center text-center">
-          <h3 className="text-[11px] font-mono font-semibold uppercase tracking-wider text-text-muted mb-2 flex items-center gap-1.5">
+          <h3 className="text-[11px] font-mono font-semibold text-text-muted mb-2 flex items-center gap-1.5">
             <Layers className="w-3.5 h-3.5 text-text-muted" /> Portfolio Distribution
           </h3>
 
@@ -166,14 +166,14 @@ export function SIPDashboard({
             </svg>
 
             <div className="absolute inset-0 flex flex-col items-center justify-center pointer-events-none">
-              <span className="text-[10px] font-mono text-text-muted">Funds</span>
+              <span className="text-[11px] font-mono text-text-muted">Funds</span>
               <span className="text-sm font-bold font-mono text-text-primary">{list.length}</span>
             </div>
           </div>
 
           <div className="flex flex-wrap gap-2 justify-center mt-2">
             {list.map((item, idx) => (
-              <div key={item?.id ?? idx} className="flex items-center gap-1 text-[10px] font-mono text-text-secondary">
+              <div key={item?.id ?? idx} className="flex items-center gap-1 text-[11px] font-mono text-text-secondary">
                 <span
                   className="w-2 h-2 rounded-full inline-block"
                   style={{ backgroundColor: colors[idx % colors.length] }}
@@ -204,7 +204,7 @@ export function SIPDashboard({
             >
               <div className="flex items-start justify-between gap-2">
                 <div>
-                  <span className="px-1.5 py-0.5 rounded text-[10px] font-mono font-medium bg-surface-secondary text-text-secondary border border-border-default mb-1 inline-block">
+                  <span className="px-1.5 py-0.5 rounded text-[11px] font-mono font-medium bg-surface-secondary text-text-secondary border border-border-default mb-1 inline-block">
                     {item.category ?? "Equity"}
                   </span>
                   <h4 className="text-sm font-semibold text-text-primary leading-tight">
@@ -217,7 +217,7 @@ export function SIPDashboard({
                     "px-2 py-0.5 rounded text-[11px] font-mono font-bold flex items-center gap-0.5 border shrink-0",
                     (retPct ?? 0) >= 0
                       ? "bg-[#2FA66A]/10 text-[#2FA66A] border-[#2FA66A]/20"
-                      : "bg-[#CF421C]/10 text-[#CF421C] border-[#CF421C]/20"
+                      : "bg-[#7C2D12]/10 text-[#7C2D12] border-[#7C2D12]/20"
                   )}
                 >
                   {(retPct ?? 0) >= 0 ? <ArrowUpRight className="w-3 h-3" /> : <ArrowDownRight className="w-3 h-3" />}
@@ -227,19 +227,19 @@ export function SIPDashboard({
 
               <div className="grid grid-cols-3 gap-2 border-t border-border-default pt-2.5 text-xs font-mono">
                 <div>
-                  <span className="text-[10px] text-text-muted block">SIP / Mo</span>
+                  <span className="text-[11px] text-text-muted block">SIP / Mo</span>
                   <span className="font-semibold text-text-primary">{formatCurrency(monthlyAmt ?? 0)}</span>
                 </div>
                 <div>
-                  <span className="text-[10px] text-text-muted block">Invested</span>
+                  <span className="text-[11px] text-text-muted block">Invested</span>
                   <span className="text-text-secondary">{formatCurrency(investedAmt ?? 0)}</span>
                 </div>
                 <div className="text-right">
-                  <span className="text-[10px] text-text-muted block">Current Value</span>
+                  <span className="text-[11px] text-text-muted block">Current Value</span>
                   <span
                     className={clsx(
                       "font-bold",
-                      (currentVal ?? 0) >= (investedAmt ?? 0) ? "text-[#2FA66A]" : "text-[#CF421C]"
+                      (currentVal ?? 0) >= (investedAmt ?? 0) ? "text-[#2FA66A]" : "text-[#7C2D12]"
                     )}
                   >
                     {formatCurrency(currentVal ?? 0)}

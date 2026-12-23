@@ -73,7 +73,7 @@ export function EMITimeline({ items, totalOutstanding }: EMITimelineProps) {
       {/* Header Banner */}
       <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 p-4 sm:p-5 rounded-lg bg-surface border border-border-default shadow-xs">
         <div>
-          <h2 className="text-[11px] font-mono font-semibold uppercase tracking-wider text-text-muted">
+          <h2 className="text-[11px] font-mono font-semibold text-text-muted">
             Total Outstanding Liability
           </h2>
           <span className="text-2xl font-bold font-mono text-text-primary tracking-tight mt-0.5 block">
@@ -119,7 +119,7 @@ export function EMITimeline({ items, totalOutstanding }: EMITimelineProps) {
                   <div>
                     <h3 className="text-sm font-semibold text-text-primary flex items-center gap-2">
                       {lenderName}
-                      <span className="px-1.5 py-0.2 rounded text-[10px] font-mono bg-surface-secondary text-text-muted border border-border-default">
+                      <span className="px-1.5 py-0.2 rounded text-[11px] font-mono bg-surface-secondary text-text-muted border border-border-default">
                         {item.loan_type ?? "Loan"}
                       </span>
                     </h3>
@@ -131,13 +131,13 @@ export function EMITimeline({ items, totalOutstanding }: EMITimelineProps) {
 
                 <div className="flex items-center gap-3 sm:text-right">
                   <div>
-                    <span className="text-[10px] text-text-muted block">Remaining</span>
+                    <span className="text-[11px] text-text-muted block">Remaining</span>
                     <span className="text-sm font-bold font-mono text-text-primary">
                       {formatCurrency(remainingAmt ?? 0)}
                     </span>
                   </div>
 
-                  <span className="px-2 py-0.5 rounded text-[10px] font-mono font-semibold bg-[#F8F7F4] text-[#D58A00] border border-[#D58A00]/20">
+                  <span className="px-2 py-0.5 rounded text-[11px] font-mono font-semibold bg-[#FAFAF9] text-[#D58A00] border border-[#D58A00]/20">
                     {monthsRemaining}m left
                   </span>
                 </div>

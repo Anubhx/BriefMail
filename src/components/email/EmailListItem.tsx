@@ -204,13 +204,13 @@ export function EmailListItem({
             </div>
 
             {subcategory && (
-              <span className="text-[10px] font-mono text-text-muted uppercase">
+              <span className="text-[11px] font-mono text-text-muted ">
                 • {subcategory}
               </span>
             )}
 
             {hasActionItem && (
-              <span className="inline-flex items-center gap-1 text-[10px] font-ui font-medium text-brand bg-brand/10 px-1.5 py-0.5 rounded">
+              <span className="inline-flex items-center gap-1 text-[11px] font-ui font-medium text-brand bg-brand/10 px-1.5 py-0.5 rounded">
                 <CheckSquare className="w-3 h-3" />
                 Action
               </span>

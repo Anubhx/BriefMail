@@ -12,7 +12,7 @@ export function FinalCTA() {
         <div className="max-w-[680px]">
           <h2
             data-reveal
-            className="font-serif text-[clamp(32px,4.6vw,52px)] font-normal leading-[1.1] tracking-[-0.01em] text-[var(--text)]"
+            className="text-balance font-serif text-[clamp(32px,4.6vw,52px)] font-normal leading-[1.1] tracking-[-0.01em] text-[var(--text)]"
           >
             Stop reading your inbox like a list.
           </h2>
@@ -32,14 +32,14 @@ export function FinalCTA() {
             <Show when="signed-out">
               <SignUpButton mode="modal">
                 <SplitButton>
-                  Connect your Gmail →
+                  Connect your Gmail
                 </SplitButton>
               </SignUpButton>
             </Show>
 
             <Show when="signed-in">
               <SplitButton href="/inbox">
-                Open Workspace →
+                Open Workspace
               </SplitButton>
             </Show>
 

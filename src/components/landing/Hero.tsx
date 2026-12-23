@@ -13,21 +13,12 @@ export function Hero() {
         <div className="grid grid-cols-1 lg:grid-cols-[1.1fr_0.9fr] gap-14 lg:gap-16 items-center">
           {/* Left Hero Narrative */}
           <div>
-            {/* Eyebrow */}
-            <div className="font-mono text-[12.5px] text-[var(--text-3)] flex items-center gap-2.5 mb-[22px]">
-              <span className="w-1.5 h-1.5 bg-[var(--emerald)] rounded-full shadow-[0_0_0_3px_rgba(47,166,106,0.15)] inline-block animate-pulse" />
-              Reads your inbox in under 5ms, most of the time
-            </div>
-
             {/* H1 Heading */}
             <h1
               data-reveal-hero
-              className="font-serif text-[clamp(38px,4.6vw,60px)] leading-[1.06] font-normal tracking-[-0.01em] text-[var(--text)] max-w-[15ch]"
+              className="font-serif text-[clamp(38px,4.6vw,60px)] leading-[1.06] font-normal tracking-[-0.01em] text-[var(--text)] max-w-[18ch] text-balance"
             >
-              Your inbox isn&apos;t a list.
-              <br />
-              It&apos;s <em className="italic text-[var(--brand)] font-normal">five different jobs</em>
-              <br />
+              Your inbox isn&apos;t a list. It&apos;s five different jobs
               pretending to be one.
             </h1>
 
@@ -37,7 +28,7 @@ export function Hero() {
               className="font-sans text-[17px] leading-[1.6] text-[var(--text-2)] max-w-[46ch] mt-6"
             >
               BriefMail reads every email that hits your Gmail and sorts it into the thing
-              it actually is - a bank alert, an interview invite, a meeting link, a bill
+              it actually is: a bank alert, an interview invite, a meeting link, a bill
               due Thursday. No more digging.
             </p>
 
@@ -46,14 +37,14 @@ export function Hero() {
               <Show when="signed-out">
                 <SignUpButton mode="modal">
                   <SplitButton>
-                    Connect your Gmail →
+                    Connect your Gmail
                   </SplitButton>
                 </SignUpButton>
               </Show>
 
               <Show when="signed-in">
                 <SplitButton href="/inbox">
-                  Go to Inbox →
+                  Go to Inbox
                 </SplitButton>
               </Show>
 
@@ -72,7 +63,7 @@ export function Hero() {
               data-reveal-hero
               className="mt-11 font-mono text-[12.5px] text-[var(--text-3)]"
             >
-              read-only by default · revoke access anytime · built on Supabase RLS
+              you approve access with Google · revoke it anytime · rows protected by Supabase RLS
             </div>
           </div>
 

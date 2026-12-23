@@ -4,7 +4,6 @@ import { useEffect, useRef } from "react";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import Lenis from "lenis";
-import { CustomCursor } from "./CustomCursor";
 import { Nav } from "./Nav";
 import { Hero } from "./Hero";
 import { ProblemSection } from "./ProblemSection";
@@ -12,6 +11,7 @@ import { PipelineSection } from "./PipelineSection";
 import { SurfacesGrid } from "./SurfacesGrid";
 import { PhilosophySection } from "./PhilosophySection";
 import { FinalCTA } from "./FinalCTA";
+import Faq from "./Faq";
 import { Footer } from "./Footer";
 import { BackgroundGridLines } from "./BackgroundGridLines";
 
@@ -269,9 +269,6 @@ export function LandingPage() {
       {/* Architectural vertical grid lines inspired by Nick Ho */}
       <BackgroundGridLines />
 
-      {/* Desktop custom cursor */}
-      <CustomCursor />
-
       {/* Navigation */}
       <Nav />
 
@@ -284,6 +281,7 @@ export function LandingPage() {
         <PipelineSection />
         <SurfacesGrid />
         <PhilosophySection />
+        <Faq />
         <FinalCTA />
       </main>
 

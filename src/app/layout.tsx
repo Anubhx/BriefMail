@@ -26,7 +26,7 @@ const jetbrainsMono = JetBrains_Mono({
 const BASE_URL = "https://briefmail.vercel.app";
 
 export const viewport: Viewport = {
-  themeColor: "#FF5A2A",
+  themeColor: "#C2410C",
 };
 
 export const metadata: Metadata = {

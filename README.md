@@ -15,9 +15,22 @@
   [Live Demo](https://briefmail.vercel.app) · [Architecture](#-system-architecture) · [Workflows](#-automated-workflow-pipelines) · [Quick Start](#-quick-start)
 </div>
 
-<p align="center">
-  <img src="docs/demo.gif" alt="BriefMail Interactive Demo" width="100%" />
-</p>
+## Demo
+
+Recorded on a local build with sample data. Sign-in and AI responses are stand-ins, so no real account or document appears.
+
+### Landing page and the three-stage sorting diagram
+
+![Landing page and the three-stage sorting diagram](docs/media/brief-home.gif)
+
+[4K video](docs/media/brief-home-4k.mp4)
+
+### The guided demo, on sample mail
+
+![The guided demo, on sample mail](docs/media/brief-tour.gif)
+
+[4K video](docs/media/brief-tour-4k.mp4)
+
 
 ---
 

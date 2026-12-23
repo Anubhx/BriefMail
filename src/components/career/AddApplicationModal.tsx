@@ -75,9 +75,9 @@ export const AddApplicationModal: React.FC<AddApplicationModalProps> = ({
   };
 
   return (
-    <div className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-stone-900/40 backdrop-blur-xs animate-in fade-in duration-200">
+    <div className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-stone-900/40 animate-in fade-in duration-200">
       <div
-        className="w-full max-w-md bg-surface-elevated border border-border-default rounded-2xl overflow-hidden shadow-xl animate-in zoom-in-95 duration-200"
+        className="w-full max-w-md bg-surface-elevated border border-border-default rounded-lg overflow-hidden shadow-xl animate-in zoom-in-95 duration-200"
         onClick={(e) => e.stopPropagation()}
       >
         {/* Header */}

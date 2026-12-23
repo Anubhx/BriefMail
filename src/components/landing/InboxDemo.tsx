@@ -84,7 +84,7 @@ export function InboxDemo() {
 
             <div
               data-demo-tag
-              className={`font-mono text-[10.5px] px-2 py-1 rounded-[5px] whitespace-nowrap opacity-0 translate-x-[6px] font-medium ${item.tagClass}`}
+              className={`font-mono text-[11px] px-2 py-1 rounded-[5px] whitespace-nowrap opacity-0 translate-x-[6px] font-medium ${item.tagClass}`}
             >
               {item.tag}
             </div>

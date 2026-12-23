@@ -53,7 +53,7 @@ export function CategoryTabs({
                 key={tab.id}
                 onClick={() => onCategoryChange(tab.id)}
                 className={clsx(
-                  "relative flex items-center gap-1.5 h-full px-1 text-xs font-ui transition-colors duration-150 outline-none uppercase tracking-wider shrink-0",
+                  "relative flex items-center gap-1.5 h-full px-1 text-xs font-ui transition-colors duration-150 outline-none shrink-0",
                   isActive
                     ? "text-brand font-semibold"
                     : "text-text-muted hover:text-text-primary"
@@ -64,7 +64,7 @@ export function CategoryTabs({
                 {count > 0 && (
                   <span
                     className={clsx(
-                      "px-1.5 py-0.5 rounded text-[10px] font-mono leading-none transition-colors",
+                      "px-1.5 py-0.5 rounded text-[11px] font-mono leading-none transition-colors",
                       isActive
                         ? "bg-brand/10 text-brand font-semibold"
                         : "bg-surface-subtle text-text-muted"

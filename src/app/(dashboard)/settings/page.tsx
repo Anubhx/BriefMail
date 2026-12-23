@@ -23,6 +23,7 @@ import {
   History,
   Play,
   Clock,
+  X,
 } from "lucide-react";
 import { formatDistanceToNow } from "date-fns";
 
@@ -453,7 +454,7 @@ function SettingsContent() {
               onClick={() => setToastMessage(null)}
               className="text-xs opacity-70 hover:opacity-100 px-1 py-0.5"
             >
-              ✕
+              <X className="w-4 h-4" aria-label="Close" />
             </button>
           </motion.div>
         )}
@@ -556,7 +557,7 @@ function SettingsContent() {
             <Cpu className="w-4 h-4 text-brand" />
           </div>
           <div>
-            <h2 className="text-xs font-mono font-semibold uppercase tracking-wider text-text-muted">
+            <h2 className="text-xs font-mono font-semibold text-text-muted">
               Pipeline Architecture
             </h2>
             <div className="flex flex-wrap items-center gap-1.5 text-xs sm:text-sm text-text-secondary mt-0.5 font-medium">
@@ -578,7 +579,7 @@ function SettingsContent() {
       </div>
 
       {/* SECTION 1 & 2: Connected Gmail Accounts Card */}
-      <div className="bg-surface-elevated rounded-2xl border border-border-default p-4 sm:p-6 flex flex-col gap-6 shadow-xs">
+      <div className="bg-surface-elevated rounded-lg border border-border-default p-4 sm:p-6 flex flex-col gap-6 shadow-xs">
         <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 border-b border-border-subtle pb-5">
           <div>
             <div className="flex items-center gap-2">
@@ -651,7 +652,7 @@ function SettingsContent() {
               animate={{ opacity: 1, scale: 1 }}
               className="py-12 px-4 flex flex-col items-center justify-center text-center rounded-xl bg-surface-subtle/30 border border-dashed border-border-default"
             >
-              <div className="w-12 h-12 rounded-2xl bg-surface-elevated border border-border-default flex items-center justify-center text-text-primary mb-3 shadow-xs">
+              <div className="w-12 h-12 rounded-lg bg-surface-elevated border border-border-default flex items-center justify-center text-text-primary mb-3 shadow-xs">
                 <Mail className="w-6 h-6 text-brand" />
               </div>
               <h3 className="text-base font-serif font-bold text-text-primary">
@@ -804,7 +805,7 @@ function SettingsContent() {
       </div>
 
       {/* SECTION: Historical Email Sync */}
-      <div className="bg-surface-elevated rounded-2xl border border-border-default p-4 sm:p-6 flex flex-col gap-5 shadow-xs">
+      <div className="bg-surface-elevated rounded-lg border border-border-default p-4 sm:p-6 flex flex-col gap-5 shadow-xs">
         <div className="border-b border-border-subtle pb-4">
           <div className="flex items-center gap-2">
             <History className="w-4 h-4 text-brand" />
@@ -977,12 +978,12 @@ function SettingsContent() {
       {/* Confirmation Dialog for Delete */}
       <AnimatePresence>
         {accountToDelete && (
-          <div className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-text-primary/30 backdrop-blur-xs">
+          <div className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-text-primary/30">
             <motion.div
               initial={{ opacity: 0, scale: 0.95, y: 10 }}
               animate={{ opacity: 1, scale: 1, y: 0 }}
               exit={{ opacity: 0, scale: 0.95, y: 10 }}
-              className="w-full max-w-md bg-surface-elevated rounded-2xl border border-border-default p-6 shadow-lg flex flex-col gap-4"
+              className="w-full max-w-md bg-surface-elevated rounded-lg border border-border-default p-6 shadow-lg flex flex-col gap-4"
             >
               <div className="flex items-center gap-3">
                 <div className="w-10 h-10 rounded-xl bg-rose-50 border border-rose-200 flex items-center justify-center text-rose-700 shrink-0">
@@ -1040,7 +1041,7 @@ export default function SettingsPage() {
       fallback={
         <div className="max-w-4xl mx-auto flex flex-col gap-6 font-sans animate-pulse">
           <div className="h-10 w-48 rounded-lg bg-surface-elevated border border-border-default" />
-          <div className="h-64 rounded-2xl bg-surface-elevated border border-border-default" />
+          <div className="h-64 rounded-lg bg-surface-elevated border border-border-default" />
         </div>
       }
     >

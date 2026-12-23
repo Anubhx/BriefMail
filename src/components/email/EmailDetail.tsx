@@ -152,7 +152,7 @@ export function EmailDetail({
             {/* Snooze Dropdown */}
             {showSnoozePicker && (
               <div className="absolute right-0 top-full mt-2 w-64 p-3 rounded-lg bg-white border border-gray-200 shadow-xl z-30 space-y-2">
-                <span className="text-[11px] font-semibold text-gray-500 uppercase tracking-wider block font-ui">
+                <span className="text-[11px] font-semibold text-gray-500 block font-ui">
                   Snooze Until
                 </span>
                 <div className="grid grid-cols-2 gap-1.5 text-xs font-ui">
@@ -177,7 +177,7 @@ export function EmailDetail({
                 </div>
 
                 <form onSubmit={handleSnoozeSubmit} className="pt-2 border-t border-gray-200 space-y-2 font-ui">
-                  <label className="text-[10px] text-gray-500 block">Custom date & time</label>
+                  <label className="text-[11px] text-gray-500 block">Custom date & time</label>
                   <input
                     type="datetime-local"
                     required
@@ -213,12 +213,12 @@ export function EmailDetail({
         <div className="px-4 sm:px-6 pt-5 pb-3">
           <div className="flex items-center gap-2 mb-1.5">
             {email.category && (
-              <span className="text-[11px] font-ui font-semibold uppercase tracking-wider text-brand">
+              <span className="text-[11px] font-ui font-semibold text-brand">
                 {email.category.replace("_", " ")}
               </span>
             )}
             {email.subcategory && (
-              <span className="text-[11px] font-mono text-gray-400 uppercase">
+              <span className="text-[11px] font-mono text-gray-400 ">
                 • {email.subcategory}
               </span>
             )}
@@ -232,7 +232,7 @@ export function EmailDetail({
         {/* Sender & Recipient Metadata */}
         <div className="flex items-center justify-between gap-4 px-4 sm:px-6 py-3 border-y border-gray-200 bg-gray-50/50">
           <div className="flex items-center gap-3">
-            <div className="w-9 h-9 rounded-full bg-gray-200 border border-gray-300 text-gray-700 flex items-center justify-center font-ui font-bold text-xs uppercase shrink-0">
+            <div className="w-9 h-9 rounded-full bg-gray-200 border border-gray-300 text-gray-700 flex items-center justify-center font-ui font-bold text-xs shrink-0">
               {displayName.charAt(0)}
             </div>
             <div>
@@ -252,7 +252,7 @@ export function EmailDetail({
         {/* AI Summary - Amber Parchment Card */}
         {email.ai_summary && (
           <div className="mx-4 sm:mx-6 my-3 p-4 rounded-lg border border-amber-200 bg-amber-50 space-y-1.5">
-            <div className="flex items-center gap-1.5 text-[11px] font-ui font-semibold uppercase tracking-wider text-amber-800">
+            <div className="flex items-center gap-1.5 text-[11px] font-ui font-semibold text-amber-800">
               <Sparkles className="w-3.5 h-3.5" />
               <span>Summary</span>
             </div>
@@ -266,11 +266,11 @@ export function EmailDetail({
         {(email.has_action_item || actionItems.length > 0) && (
           <div className="mx-4 sm:mx-6 my-3 rounded-lg border border-gray-200 bg-gray-50 p-4 space-y-3">
             <div className="flex items-center justify-between">
-              <span className="text-xs font-ui font-semibold uppercase tracking-wider text-gray-900 flex items-center gap-2">
+              <span className="text-xs font-ui font-semibold text-gray-900 flex items-center gap-2">
                 <CheckCircle2 className="h-4 w-4 text-emerald-700" />
                 Action Items
               </span>
-              <span className="text-[10px] text-gray-500 font-mono">
+              <span className="text-[11px] text-gray-500 font-mono">
                 {actionItems.length} item{actionItems.length === 1 ? "" : "s"}
               </span>
             </div>
@@ -297,7 +297,7 @@ export function EmailDetail({
                         {item.description}
                       </p>
                       {item.due_date && (
-                        <span className="text-[10px] font-mono text-amber-700 block mt-0.5">
+                        <span className="text-[11px] font-mono text-amber-700 block mt-0.5">
                           Due: {item.due_date}
                         </span>
                       )}
@@ -338,7 +338,7 @@ export function EmailDetail({
         {/* Attachments */}
         {email.attachments && email.attachments.length > 0 && (
           <div className="mx-4 sm:mx-6 my-4 pt-4 border-t border-gray-200 space-y-3">
-            <div className="text-xs font-ui font-semibold text-gray-500 uppercase tracking-wider flex items-center gap-1.5">
+            <div className="text-xs font-ui font-semibold text-gray-500 flex items-center gap-1.5">
               <Paperclip className="w-3.5 h-3.5" />
               <span>Attachments ({email.attachments.length})</span>
             </div>
@@ -368,7 +368,7 @@ export function EmailDetail({
 
   return (
     <AnimatePresence>
-      <div className="fixed inset-0 z-50 overflow-y-auto bg-white md:bg-black/40 md:backdrop-blur-xs flex justify-end">
+      <div className="fixed inset-0 z-50 overflow-y-auto bg-white md:bg-black/40 flex justify-end">
         {/* Backdrop dismiss on tablet/desktop */}
         <motion.div
           initial={{ opacity: 0 }}

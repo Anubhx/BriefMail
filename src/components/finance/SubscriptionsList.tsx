@@ -49,7 +49,7 @@ export function SubscriptionsList({ subscriptions }: SubscriptionsListProps) {
       {/* Header Commitment Banner */}
       <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 p-4 sm:p-5 rounded-lg bg-surface border border-border-default shadow-xs">
         <div>
-          <span className="text-[11px] font-mono font-semibold uppercase tracking-wider text-text-muted">
+          <span className="text-[11px] font-mono font-semibold text-text-muted">
             Recurring Monthly Commitment
           </span>
           <h2 className="text-2xl font-bold font-mono text-text-primary tracking-tight mt-0.5">
@@ -101,7 +101,7 @@ export function SubscriptionsList({ subscriptions }: SubscriptionsListProps) {
 
                 <span
                   className={clsx(
-                    "px-2 py-0.5 rounded text-[10px] font-mono font-semibold border flex items-center gap-1",
+                    "px-2 py-0.5 rounded text-[11px] font-mono font-semibold border flex items-center gap-1",
                     isActive
                       ? "bg-[#2FA66A]/10 text-[#2FA66A] border-[#2FA66A]/20"
                       : "bg-surface-secondary text-text-muted border-border-default"

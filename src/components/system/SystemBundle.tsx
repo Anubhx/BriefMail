@@ -54,7 +54,7 @@ export const SystemBundle: React.FC<SystemBundleProps> = ({
   const totalCount = emails.length;
 
   return (
-    <div className="rounded-2xl border border-border-default bg-surface-elevated overflow-hidden transition-all duration-200 shadow-xs">
+    <div className="rounded-lg border border-border-default bg-surface-elevated overflow-hidden transition-all duration-200 shadow-xs">
       {/* Collapsed Header / Accordion Trigger */}
       <div
         onClick={() => setIsExpanded(!isExpanded)}
@@ -71,7 +71,7 @@ export const SystemBundle: React.FC<SystemBundleProps> = ({
                 System & Low-Priority Notifications
               </h3>
               {unreadCount > 0 && (
-                <span className="px-2 py-0.5 rounded-full text-[10px] font-mono font-medium bg-blue-50 text-blue-800 border border-blue-200">
+                <span className="px-2 py-0.5 rounded-full text-[11px] font-mono font-medium bg-blue-50 text-blue-800 border border-blue-200">
                   {unreadCount} Unread
                 </span>
               )}
@@ -136,7 +136,7 @@ export const SystemBundle: React.FC<SystemBundleProps> = ({
                       <span className="font-medium text-xs text-text-primary truncate">
                         {email.from_name || email.from_email || "System Service"}
                       </span>
-                      <span className="text-[10px] uppercase font-mono px-2 py-0.5 rounded-md bg-surface-subtle text-text-muted border border-border-default">
+                      <span className="text-[11px] font-mono px-2 py-0.5 rounded-md bg-surface-subtle text-text-muted border border-border-default">
                         {email.subcategory || "Digest"}
                       </span>
                     </div>

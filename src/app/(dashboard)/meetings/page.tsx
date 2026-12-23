@@ -166,12 +166,12 @@ export default function MeetingsPage() {
 
       {/* QUICK JOIN HERO BANNER (If meeting is in next 30 mins or happening now) */}
       {nextMeetingSoon && (
-        <div className="relative overflow-hidden rounded-2xl bg-emerald-50/60 p-5 sm:p-6 border border-emerald-200/80 shadow-xs animate-in fade-in slide-in-from-top-4 duration-300">
+        <div className="relative overflow-hidden rounded-lg bg-emerald-50/60 p-5 sm:p-6 border border-emerald-200/80 shadow-xs animate-in fade-in slide-in-from-top-4 duration-300">
           <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
             <div className="space-y-1.5">
               <div className="flex items-center gap-2">
                 <span className="flex h-2.5 w-2.5 rounded-full bg-emerald-600 animate-ping" />
-                <span className="text-xs font-mono font-bold uppercase tracking-wider text-emerald-800">
+                <span className="text-xs font-mono font-bold text-emerald-800">
                   Quick Join - Next Up
                 </span>
               </div>
@@ -253,7 +253,7 @@ export default function MeetingsPage() {
           {[1, 2, 3].map((i) => (
             <div
               key={i}
-              className="h-36 rounded-2xl bg-surface-elevated border border-border-default animate-pulse p-6"
+              className="h-36 rounded-lg bg-surface-elevated border border-border-default animate-pulse p-6"
             />
           ))}
         </div>
@@ -265,8 +265,8 @@ export default function MeetingsPage() {
             ))}
           </div>
         ) : (
-          <div className="rounded-2xl border border-border-default bg-surface-elevated p-12 text-center flex flex-col items-center justify-center">
-            <div className="h-12 w-12 rounded-2xl bg-purple-50 text-purple-700 flex items-center justify-center mb-3 border border-purple-200">
+          <div className="rounded-lg border border-border-default bg-surface-elevated p-12 text-center flex flex-col items-center justify-center">
+            <div className="h-12 w-12 rounded-lg bg-purple-50 text-purple-700 flex items-center justify-center mb-3 border border-purple-200">
               <Calendar className="h-6 w-6" />
             </div>
             <h3 className="text-base font-serif font-bold text-text-primary">
@@ -284,8 +284,8 @@ export default function MeetingsPage() {
           ))}
         </div>
       ) : (
-        <div className="rounded-2xl border border-border-default bg-surface-elevated p-12 text-center flex flex-col items-center justify-center">
-          <div className="h-12 w-12 rounded-2xl bg-surface-subtle text-text-muted flex items-center justify-center mb-3 border border-border-default">
+        <div className="rounded-lg border border-border-default bg-surface-elevated p-12 text-center flex flex-col items-center justify-center">
+          <div className="h-12 w-12 rounded-lg bg-surface-subtle text-text-muted flex items-center justify-center mb-3 border border-border-default">
             <CheckCircle2 className="h-6 w-6" />
           </div>
           <h3 className="text-base font-serif font-bold text-text-primary">
@@ -299,9 +299,9 @@ export default function MeetingsPage() {
 
       {/* Add Meeting Modal */}
       {isAddModalOpen && (
-        <div className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-text-primary/30 backdrop-blur-xs animate-in fade-in duration-200">
+        <div className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-text-primary/30 animate-in fade-in duration-200">
           <div
-            className="w-full max-w-md bg-surface-elevated border border-border-default rounded-2xl overflow-hidden shadow-lg animate-in zoom-in-95 duration-200"
+            className="w-full max-w-md bg-surface-elevated border border-border-default rounded-lg overflow-hidden shadow-lg animate-in zoom-in-95 duration-200"
             onClick={(e) => e.stopPropagation()}
           >
             <div className="flex items-center justify-between px-6 py-5 border-b border-border-subtle bg-surface-subtle/50">

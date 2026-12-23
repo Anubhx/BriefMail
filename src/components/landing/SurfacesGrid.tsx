@@ -131,7 +131,7 @@ export function SurfacesGrid() {
         <div className="grid grid-cols-1 md:grid-cols-[0.42fr_0.58fr] gap-5 md:gap-16 mb-12 md:mb-[72px]">
           <div>
             <span className="font-mono text-[12.5px] text-[var(--text-3)]">
-              03 — inside the app
+              Inside the app
             </span>
           </div>
           <div>

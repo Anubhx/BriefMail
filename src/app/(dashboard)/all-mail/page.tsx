@@ -394,7 +394,7 @@ export default function AllMailPage() {
             <Filter className="h-3.5 w-3.5" />
             <span>Filters</span>
             {activeFiltersCount > 0 && (
-              <span className="ml-1 px-1.5 py-0.2 rounded-full bg-brand text-white text-[10px] font-bold">
+              <span className="ml-1 px-1.5 py-0.2 rounded-full bg-brand text-white text-[11px] font-bold">
                 {activeFiltersCount}
               </span>
             )}
@@ -413,7 +413,7 @@ export default function AllMailPage() {
           <div className="flex items-center justify-between border-b border-border pb-2.5">
             <div className="flex items-center gap-2">
               <Filter className="h-4 w-4 text-brand" />
-              <h3 className="text-xs font-bold uppercase tracking-wider text-text-primary font-ui">
+              <h3 className="text-xs font-bold text-text-primary font-ui">
                 Filter Mail
               </h3>
             </div>
@@ -437,7 +437,7 @@ export default function AllMailPage() {
               </label>
               <div className="grid grid-cols-2 gap-2">
                 <div>
-                  <span className="text-[10px] text-text-muted block mb-1 font-ui">From</span>
+                  <span className="text-[11px] text-text-muted block mb-1 font-ui">From</span>
                   <input
                     type="date"
                     value={dateFrom}
@@ -449,7 +449,7 @@ export default function AllMailPage() {
                   />
                 </div>
                 <div>
-                  <span className="text-[10px] text-text-muted block mb-1 font-ui">To</span>
+                  <span className="text-[11px] text-text-muted block mb-1 font-ui">To</span>
                   <input
                     type="date"
                     value={dateTo}
@@ -539,7 +539,7 @@ export default function AllMailPage() {
                   </option>
                 ))}
               </select>
-              <p className="text-[10px] text-text-muted">
+              <p className="text-[11px] text-text-muted">
                 Filter stream to emails delivered to a specific mailbox
               </p>
             </div>
@@ -557,7 +557,7 @@ export default function AllMailPage() {
                     setSelectedCategories(CATEGORY_OPTIONS.map((c) => c.id));
                     handleFilterChange();
                   }}
-                  className="text-[10px] text-brand hover:underline font-medium"
+                  className="text-[11px] text-brand hover:underline font-medium"
                 >
                   Select All
                 </button>
@@ -567,7 +567,7 @@ export default function AllMailPage() {
                     setSelectedCategories([]);
                     handleFilterChange();
                   }}
-                  className="text-[10px] text-text-muted hover:text-text-primary"
+                  className="text-[11px] text-text-muted hover:text-text-primary"
                 >
                   Clear
                 </button>
@@ -704,7 +704,7 @@ export default function AllMailPage() {
         {/* Email List Column */}
         <div className="flex-1 lg:w-[420px] lg:flex-initial flex flex-col bg-surface rounded-lg border border-border overflow-hidden min-w-0">
           <div className="flex items-center justify-between px-4 py-2.5 border-b border-border bg-surface-secondary">
-            <h2 className="text-xs font-ui font-semibold text-text-primary uppercase tracking-wider">
+            <h2 className="text-xs font-ui font-semibold text-text-primary ">
               Messages
             </h2>
             <span className="text-[11px] font-mono text-text-muted">
